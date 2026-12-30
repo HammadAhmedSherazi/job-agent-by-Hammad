@@ -2,10 +2,10 @@
 
 This repo is public, so do not put your phone number, email or home address here.
 
-- Name: Ali Sample
-- City: Islamabad, Pakistan (looking for remote work)
-- Looking for: junior Python or backend developer jobs
-- Skills: Python, SQL, Git, basic FastAPI
-- Projects: a small library API built with FastAPI and SQLite
-- Experience: 6 months of freelance Python scripting
+- Name: Hammad Ahmed
+- City: Karachi, Pakistan (looking for remote work or onsite job)
+- Looking for: Flutter Developer, Mobile Application Developer or AI Engineering jobs
+- Skills: Flutter, Dart, Python
+- Projects: US Based Client Multiples Mobile Application Projects (Velora App, PartyCade etc)
+- Experience: I have more than 4 years for experiences in Mobile Application Development
 - Languages: Urdu, English
